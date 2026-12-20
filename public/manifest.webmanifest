@@ -1,0 +1,18 @@
+{
+  "name": "Liste de Noël Familiale",
+  "short_name": "Liste Noël",
+  "description": "Listes de cadeaux de Noël par foyer et par cercle familial, réservations anti-spoiler et suivi budget.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#faf6f0",
+  "theme_color": "#153328",
+  "lang": "fr",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
